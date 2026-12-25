@@ -1,25 +1,33 @@
 # 基于大数据的用户行为分析系统
 
-## 题目
+## 1. 题目
 题号03：基于大数据的用户行为分析系统——按日活跃用户统计与去重规则验证
 
-## 用户
-课程教师/项目验收人
+## 2. 用户与目标
+用户：课程教师/项目验收人。
+目标：对合成用户行为日志进行清洗、去重，按日统计 DAU 和 PV，并用小样例核对去重规则。
 
-## 输入
-合成用户行为日志 CSV：event_id, user_id, event_time, event_type, page_id, device_id
-
-## 输出
-1. 每日活跃用户数 DAU 表
-2. 每日事件量 PV 表
-3. 去重规则测试结果
-4. DAU 趋势图
-5. 运行说明
-
-## 验收条件
-- 同一用户同一天多条行为只计1个活跃用户
-- 同一用户跨天行为分别计入两天
-- 重复 event_id 只保留一条
-- 空 user_id、非法时间、未知事件类型被过滤
-- 小样例手工预期与程序输出一致
-- 能从Git指定版本复跑成功
+## 3. 目录结构
+```text
+user-behavior-analytics/
+├─ README.md
+├─ requirements.txt
+├─ .gitignore
+├─ docs/
+│  ├─ requirements.md
+│  ├─ design-overall.md
+│  ├─ design-detailed.md
+│  └─ test-record.md
+├─ data/
+│  └─ sample_events.csv
+├─ src/
+│  ├─ clean.py
+│  ├─ analyze.py
+│  ├─ visualize.py
+│  └─ generate_data.py
+├─ tests/
+│  └─ test_dau.py
+├─ outputs/
+└─ ai-records/
+   ├─ ai-decision-01.md
+   └─ ai-decision-02.md
