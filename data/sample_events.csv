@@ -1,0 +1,11 @@
+event_id,user_id,event_time,event_type,page_id,device_id
+e1,u1,2026-10-12 08:00:00,view,p1,d1
+e2,u1,2026-10-12 09:00:00,click,p2,d1
+e3,u2,2026-10-12 10:00:00,login,p1,d2
+e4,u1,2026-10-13 08:00:00,view,p1,d1
+e5,u3,2026-10-13 09:00:00,view,p3,d3
+e6,u2,2026-10-13 10:00:00,logout,p1,d2
+e7,u2,2026-10-13 10:00:00,logout,p1,d2
+e8,,2026-10-13 11:00:00,view,p1,d1
+e9,u4,bad-time,view,p1,d1
+e10,u5,2026-10-13 12:00:00,unknown,p1,d1
