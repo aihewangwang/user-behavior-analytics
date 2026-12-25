@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 outputs/*.csv
+outputs/*.png
+data/large_events.csv
+outputs_large/
